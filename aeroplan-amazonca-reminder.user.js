@@ -7,6 +7,8 @@
 // @match        *://*.amazon.ca/cart*
 // @match        *://*.amazon.ca/gp/buy/*
 // @match        *://*.amazon.ca/checkout/*
+// @updateURL    https://raw.githubusercontent.com/doandaniel/aeroplan-estore-amazonca-reminder/main/aeroplan-amazonca-reminder.user.js
+// @downloadURL  https://raw.githubusercontent.com/doandaniel/aeroplan-estore-amazonca-reminder/main/aeroplan-amazonca-reminder.user.js
 // @grant        none
 // ==/UserScript==
 
